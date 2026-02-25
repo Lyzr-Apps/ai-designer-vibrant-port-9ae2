@@ -1,0 +1,72 @@
+{
+  "agent_name": "Design Research Agent",
+  "agent_id": "699e9de555140cb9a8fc89d3",
+  "description": "Crawls selected design platform (Dribbble, Pinterest, Awwwards, Behance, Webflow) or specific URL to extract layout structures, color palettes, typography, and component patterns",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "platform_analyzed": "string",
+    "color_palette": {
+      "primary": "string",
+      "secondary": "string",
+      "accent": "string",
+      "background": "string",
+      "text": "string",
+      "additional_colors": ["string"]
+    },
+    "typography": {
+      "heading_font": "string",
+      "body_font": "string",
+      "heading_sizes": "string",
+      "body_size": "string",
+      "font_weights": "string",
+      "line_height": "string"
+    },
+    "layout_patterns": {
+      "grid_system": "string",
+      "sections": ["string"],
+      "spacing": "string",
+      "responsive_approach": "string"
+    },
+    "component_patterns": ["string"],
+    "visual_effects": ["string"],
+    "design_summary": "string"
+  },
+  "example_response": {
+    "platform_analyzed": "sample string",
+    "color_palette": {
+      "primary": "sample string",
+      "secondary": "sample string",
+      "accent": "sample string",
+      "background": "sample string",
+      "text": "sample string",
+      "additional_colors": ["sample string"]
+    },
+    "typography": {
+      "heading_font": "sample string",
+      "body_font": "sample string",
+      "heading_sizes": "sample string",
+      "body_size": "sample string",
+      "font_weights": "sample string",
+      "line_height": "sample string"
+    },
+    "layout_patterns": {
+      "grid_system": "sample string",
+      "sections": ["sample string"],
+      "spacing": "sample string",
+      "responsive_approach": "sample string"
+    },
+    "component_patterns": ["sample string"],
+    "visual_effects": ["sample string"],
+    "design_summary": "sample string"
+  },
+  "has_module_outputs": true,
+  "module_outputs_example": {
+    "artifact_files": [
+      {
+        "file_url": "https://example.com/image.png"
+      }
+    ]
+  }
+}

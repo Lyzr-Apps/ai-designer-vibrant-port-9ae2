@@ -1,0 +1,57 @@
+{
+  "agent_name": "Layout Builder Agent",
+  "agent_id": "699e9de655140cb9a8fc89d5",
+  "description": "Takes extracted design intelligence and user prompt to generate complete website layout including HTML/CSS structure, responsive grid, component hierarchy, and styling",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "website_title": "string",
+    "html_structure": "string",
+    "css_styles": "string",
+    "sections": [
+      {
+        "name": "string",
+        "html": "string",
+        "description": "string"
+      }
+    ],
+    "responsive_breakpoints": {
+      "desktop": "string",
+      "tablet": "string",
+      "mobile": "string"
+    },
+    "design_tokens_applied": {
+      "colors": "string",
+      "typography": "string",
+      "spacing": "string"
+    },
+    "component_list": ["string"],
+    "layout_summary": "string"
+  },
+  "example_response": {
+    "website_title": "sample string",
+    "html_structure": "sample string",
+    "css_styles": "sample string",
+    "sections": [
+      {
+        "name": "sample string",
+        "html": "sample string",
+        "description": "sample string"
+      }
+    ],
+    "responsive_breakpoints": {
+      "desktop": "sample string",
+      "tablet": "sample string",
+      "mobile": "sample string"
+    },
+    "design_tokens_applied": {
+      "colors": "sample string",
+      "typography": "sample string",
+      "spacing": "sample string"
+    },
+    "component_list": ["sample string"],
+    "layout_summary": "sample string"
+  },
+  "has_module_outputs": false
+}

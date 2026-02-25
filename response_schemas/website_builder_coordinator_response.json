@@ -1,0 +1,102 @@
+{
+  "agent_name": "Website Builder Coordinator",
+  "agent_id": "699e9e10457a9f9387c655ca",
+  "description": "Coordinates design research and layout generation workflow; routes user prompt and reference selection to sub-agents, aggregates final website output",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "recommended_platform": "string",
+    "design_research": {
+      "platform_analyzed": "string",
+      "color_palette": {
+        "primary": "string",
+        "secondary": "string",
+        "accent": "string",
+        "background": "string",
+        "text": "string"
+      },
+      "typography": {
+        "heading_font": "string",
+        "body_font": "string",
+        "heading_sizes": "string",
+        "body_size": "string"
+      },
+      "layout_patterns": [
+        "string"
+      ],
+      "component_patterns": [
+        "string"
+      ],
+      "design_summary": "string"
+    },
+    "website_layout": {
+      "website_title": "string",
+      "html_structure": "string",
+      "css_styles": "string",
+      "sections": [
+        {
+          "name": "string",
+          "html": "string",
+          "description": "string"
+        }
+      ],
+      "component_list": [
+        "string"
+      ],
+      "layout_summary": "string"
+    },
+    "generation_status": "string"
+  },
+  "example_response": {
+    "recommended_platform": "sample string",
+    "design_research": {
+      "platform_analyzed": "sample string",
+      "color_palette": {
+        "primary": "sample string",
+        "secondary": "sample string",
+        "accent": "sample string",
+        "background": "sample string",
+        "text": "sample string"
+      },
+      "typography": {
+        "heading_font": "sample string",
+        "body_font": "sample string",
+        "heading_sizes": "sample string",
+        "body_size": "sample string"
+      },
+      "layout_patterns": [
+        "sample string"
+      ],
+      "component_patterns": [
+        "sample string"
+      ],
+      "design_summary": "sample string"
+    },
+    "website_layout": {
+      "website_title": "sample string",
+      "html_structure": "sample string",
+      "css_styles": "sample string",
+      "sections": [
+        {
+          "name": "sample string",
+          "html": "sample string",
+          "description": "sample string"
+        }
+      ],
+      "component_list": [
+        "sample string"
+      ],
+      "layout_summary": "sample string"
+    },
+    "generation_status": "sample string"
+  },
+  "has_module_outputs": true,
+  "module_outputs_example": {
+    "artifact_files": [
+      {
+        "file_url": "https://example.com/image.png"
+      }
+    ]
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "app_name": "AI Website Builder Studio",
+  "agents": {
+    "Design Research Agent": {
+      "agent_id": "699e9de555140cb9a8fc89d3",
+      "type": "sub-agent",
+      "provider": "perplexity",
+      "model": "sonar-pro",
+      "managed_by": "Website Builder Coordinator",
+      "response_schema_file": "response_schemas/design_research_agent_response.json"
+    },
+    "Layout Builder Agent": {
+      "agent_id": "699e9de655140cb9a8fc89d5",
+      "type": "sub-agent",
+      "provider": "openai",
+      "model": "gpt-4.1",
+      "managed_by": "Website Builder Coordinator",
+      "response_schema_file": "response_schemas/layout_builder_agent_response.json"
+    },
+    "Website Builder Coordinator": {
+      "agent_id": "699e9e10457a9f9387c655ca",
+      "type": "manager",
+      "provider": "openai",
+      "model": "gpt-4.1",
+      "managed_agents": [
+        "699e9de555140cb9a8fc89d3",
+        "699e9de655140cb9a8fc89d5"
+      ],
+      "response_schema_file": "response_schemas/website_builder_coordinator_response.json"
+    },
+    "Figma Export Agent": {
+      "agent_id": "699e9e1055140cb9a8fc89f6",
+      "type": "independent",
+      "provider": "openai",
+      "model": "gpt-4.1",
+      "response_schema_file": "response_schemas/figma_export_agent_response.json"
+    }
+  },
+  "primary_agent_id": "699e9e10457a9f9387c655ca",
+  "secondary_agent_ids": {
+    "figma_export": "699e9e1055140cb9a8fc89f6"
+  }
+}

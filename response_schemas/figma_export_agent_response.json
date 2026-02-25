@@ -1,0 +1,110 @@
+{
+  "agent_name": "Figma Export Agent",
+  "agent_id": "699e9e1055140cb9a8fc89f6",
+  "description": "Converts the generated website layout into a dynamic Figma page with proper layers, components, and design tokens",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "figma_specification": {
+      "page_name": "string",
+      "canvas_width": "string",
+      "canvas_height": "string",
+      "background_color": "string"
+    },
+    "design_tokens": {
+      "color_styles": [
+        {
+          "name": "string",
+          "value": "string"
+        }
+      ],
+      "text_styles": [
+        {
+          "name": "string",
+          "font_family": "string",
+          "font_size": "string",
+          "font_weight": "string",
+          "line_height": "string"
+        }
+      ]
+    },
+    "frame_hierarchy": [
+      {
+        "name": "string",
+        "type": "string",
+        "width": "string",
+        "height": "string",
+        "children": [
+          "string"
+        ]
+      }
+    ],
+    "components": [
+      {
+        "name": "string",
+        "description": "string",
+        "properties": [
+          "string"
+        ]
+      }
+    ],
+    "export_instructions": "string",
+    "export_status": "string"
+  },
+  "example_response": {
+    "figma_specification": {
+      "page_name": "sample string",
+      "canvas_width": "sample string",
+      "canvas_height": "sample string",
+      "background_color": "sample string"
+    },
+    "design_tokens": {
+      "color_styles": [
+        {
+          "name": "sample string",
+          "value": "sample string"
+        }
+      ],
+      "text_styles": [
+        {
+          "name": "sample string",
+          "font_family": "sample string",
+          "font_size": "sample string",
+          "font_weight": "sample string",
+          "line_height": "sample string"
+        }
+      ]
+    },
+    "frame_hierarchy": [
+      {
+        "name": "sample string",
+        "type": "sample string",
+        "width": "sample string",
+        "height": "sample string",
+        "children": [
+          "sample string"
+        ]
+      }
+    ],
+    "components": [
+      {
+        "name": "sample string",
+        "description": "sample string",
+        "properties": [
+          "sample string"
+        ]
+      }
+    ],
+    "export_instructions": "sample string",
+    "export_status": "sample string"
+  },
+  "has_module_outputs": true,
+  "module_outputs_example": {
+    "artifact_files": [
+      {
+        "file_url": "https://example.com/image.png"
+      }
+    ]
+  }
+}
